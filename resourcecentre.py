@@ -30,7 +30,7 @@ def count_available(items):
 def menu():
     x = -1
     # valid choices are 0 to 4 (0 = Quit)
-    while not 0 <= x <= 5:
+    while not MENU_MIN <= x <= MENU_MAX:
         print("\n==============================================")
         print("RESOURCE CENTRE SYSTEM:")
         print("1. Add item")
@@ -158,5 +158,59 @@ def go():
 def tag_unused():
     return "___never___"
 
+def tag_unused():
+    return "___never___"
 
-go()
+def print_header(message):
+    print("")
+    print("==============================================")
+    print(message)
+    print("==============================================")
+
+print_header("Add an item")
+
+def go():
+    choice = menu("1. add_item", "2. display_items", "3. loan_item", "4. return_item", "5. display_counts")
+def add_item():
+    pass
+    
+
+def display_items():
+    
+
+ def loan_item():
+    
+    
+  def return_item():
+    
+
+   def display_counts():
+
+
+
+
+
+    
+
+
+    choice = menu()
+    while choice != 0:
+        if choice == 1:
+            add_item()
+        elif choice == 2:
+            display_items()
+        elif choice == 3:
+            loan_item()
+        elif choice == 4:
+            return_item()
+        elif choice == 5:
+            display_counts()
+        else:
+            print("Invalid choice.")
+        choice = menu()
+        print("good bye")
+        
+
+
+
+    
